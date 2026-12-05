@@ -9,6 +9,7 @@ import os
 import sys
 
 JOKE = (
+    # One line, 179 characters / 181 bytes, no trailing newline in entry.txt.
     "You asked me to write a viral joke about AI, so I studied 3,214,908 tweets "
     "and found the secret: humans will share anything, as long as it insults "
     "them personally \u2014 like this one."
